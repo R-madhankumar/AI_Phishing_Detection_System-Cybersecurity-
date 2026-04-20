@@ -1,6 +1,6 @@
 ========================================
    PHISHING DETECTOR AI
-   By: [Your Name] | SIH 2025
+   By: [Madhan Kumar R] | SIH 2025
 ========================================
 
 REQUIREMENTS:
@@ -46,8 +46,8 @@ RESULTS:
 
 SUPPORT:
 ━━━━━━━
-Email: [your email]
-GitHub: [your github]
+Email: [madhankumar6vsbec@gmail.com]
+GitHub: [https://github.com/R-madhankumar]
 
 ========================================
    Stay Safe Online! 🛡️
